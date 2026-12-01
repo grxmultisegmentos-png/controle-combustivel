@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/cartao"
+            android:orientation="vertical"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="14dp">
+
+            <TextView style="@style/Rotulo" android:text="Data" />
+            <EditText
+                android:id="@+id/etData"
+                style="@style/Campo"
+                android:clickable="true"
+                android:cursorVisible="false"
+                android:focusable="false"
+                android:inputType="none" />
+
+            <TextView style="@style/Rotulo" android:text="Placa do veículo *" />
+            <AutoCompleteTextView
+                android:id="@+id/etPlaca"
+                style="@style/Campo"
+                android:fontFamily="monospace"
+                android:hint="ABC1D23"
+                android:inputType="textCapCharacters|textNoSuggestions"
+                android:maxLines="1" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView style="@style/Rotulo" android:text="Km inicial *" />
+                    <EditText
+                        android:id="@+id/etKmIni"
+                        style="@style/Campo"
+                        android:hint="0"
+                        android:inputType="number"
+                        android:maxLines="1" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView style="@style/Rotulo" android:text="Km final *" />
+                    <EditText
+                        android:id="@+id/etKmFim"
+                        style="@style/Campo"
+                        android:hint="0"
+                        android:inputType="number"
+                        android:maxLines="1" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView style="@style/Rotulo" android:text="Combustível (litros) *" />
+                    <EditText
+                        android:id="@+id/etLitros"
+                        style="@style/Campo"
+                        android:digits="0123456789.,"
+                        android:hint="0,00"
+                        android:inputType="numberDecimal"
+                        android:maxLines="1" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView style="@style/Rotulo" android:text="Valor total (R$)" />
+                    <EditText
+                        android:id="@+id/etValor"
+                        style="@style/Campo"
+                        android:digits="0123456789.,"
+                        android:hint="opcional"
+                        android:inputType="numberDecimal"
+                        android:maxLines="1" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView style="@style/Rotulo" android:text="Observação" />
+            <EditText
+                android:id="@+id/etObs"
+                style="@style/Campo"
+                android:hint="Posto, motorista, tipo de combustível…"
+                android:inputType="textCapSentences|textMultiLine"
+                android:maxLines="3" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvCalculo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/cartao"
+            android:padding="14dp"
+            android:textColor="@color/primaria"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnSalvar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/botao"
+            android:text="Salvar"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnExcluir"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:color/transparent"
+            android:text="Excluir registro"
+            android:textColor="@color/perigo" />
+    </LinearLayout>
+</ScrollView>

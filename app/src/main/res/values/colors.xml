@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaria">#0D47A1</color>
+    <color name="primaria_escura">#002171</color>
+    <color name="destaque">#FF8F00</color>
+    <color name="fundo">#F2F4F7</color>
+    <color name="cartao">#FFFFFF</color>
+    <color name="texto">#1C1F24</color>
+    <color name="texto_suave">#5F6670</color>
+    <color name="perigo">#C62828</color>
+</resources>
